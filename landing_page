@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devyani - Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#6a11cb,#2575fc,#ff416c);
+background-size:400% 400%;
+animation:bg 10s infinite;
+color:white;
+}
+
+@keyframes bg{
+0%{background-position:0 0;}
+50%{background-position:100% 100%;}
+100%{background-position:0 0;}
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 10%;
+background:rgba(0,0,0,0.3);
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+}
+
+nav h2{
+font-size:22px;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+padding:80px 10%;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero h2{
+color:yellow;
+margin:10px 0;
+}
+
+.hero p{
+margin-top:10px;
+opacity:0.9;
+}
+
+img{
+width:260px;
+height:260px;
+border-radius:50%;
+border:6px solid white;
+box-shadow:0 0 25px cyan;
+object-fit:cover;
+transition:0.4s;
+}
+
+img:hover{
+transform:scale(1.05);
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#ffeb3b;
+color:black;
+font-weight:bold;
+text-decoration:none;
+border-radius:30px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#00ffcc;
+transform:translateY(-5px);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.4);
+margin-top:30px;
+}
+
+@media(max-width:768px){
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+.hero h1{
+font-size:35px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Devyani</h2>
+<div>
+<a href="#hero" style="color:white;text-decoration:none;margin:0 10px;">Home</a>
+<a href="#about" style="color:white;text-decoration:none;margin:0 10px;">About</a>
+</div>
+</nav>
+
+<section class="hero" id="hero">
+
+<div class="hero-text">
+<h3>Hello 👋</h3>
+<h1>Devyani Chavhan</h1>
+<h2>AI & Data Science Student</h2>
+
+<p>
+Passionate about Web Development, Java and Artificial Intelligence.
+</p>
+
+<a href="#about" class="btn">Know More</a>
+</div>
+
+<div>
+<img src="profile.jpg" alt="Profile">
+</div>
+
+</section>
+
+<section id="about" style="padding:60px 10%; text-align:center;">
+<h2>About Me</h2>
+<p style="max-width:700px;margin:20px auto;opacity:0.9;">
+I am an AI & Data Science student with a strong interest in building modern web applications and learning new technologies. I enjoy working on projects related to Java, Web Development and databases.
+</p>
+</section>
+
+<footer>
+Made with ❤️ by Devyani Chavhan
+</footer>
+
+</body>
+</html>
